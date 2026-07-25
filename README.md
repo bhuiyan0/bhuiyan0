@@ -1,6 +1,6 @@
 # Hey there 👋 I'm Mamun
 
-### Full Stack JavaScript Engineer | React • Next.js • NestJS • TypeScript • Svelte
+### Full Stack JavaScript Engineer | React • Next.js • Node.js • NestJS • TypeScript • Svelte
 
 Building scalable SaaS platforms, PropTech applications, geospatial experiences, and modern web products end-to-end.
 
